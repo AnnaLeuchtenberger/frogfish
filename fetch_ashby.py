@@ -117,6 +117,14 @@ print(f"Passed location filter: {location_matches}")
 print(f"Passed title filter: {title_matches}")
 print(f"Passed both filters: {len(final_matches)}\n")
 
+from evaluate_job import evaluate_job
+
+if final_matches:
+    for job in final_matches[:10]:
+        print(f"\nEvaluating: {job.title} @ {job.company}")
+        result = evaluate_job(job.description)
+        print(json.dumps(result, indent=2))
+
 # for job in final_matches:
 #     print(f"MATCH: {job.title}")
 #     print(f"  Company: {job.company}")
