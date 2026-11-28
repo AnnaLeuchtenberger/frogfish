@@ -36,7 +36,7 @@ The core pipeline (job ingestion, filtering, and persistence) is working, and I'
 
 ## Why build this? (Why not just set a job search alert?)
 
-### Reason #1: Title confusion!
+### Reason #1: Many different titles for the same role
 
 When I started looking for a job in late 2026, I realized there was a tsunami of possible title combinations in the post-sale B2B SaaS space I've worked in for six years.
 
@@ -83,14 +83,16 @@ Engineer        Lead            Director           Systems Architect
 
                                                    (and the list goes on...)
 ```
-
-Even if two jobs had the same title, the function was often wildly different. A "Solutions Architect" role could mean "sales presentations, slide decks, 30% travel," or it could mean "make the most important technical decisions at the company," or something in the middle.
-
 I wanted to deterministically find all possible title combinations in the most efficient way. 
+
+### Reason #2: Many different roles for the same title 
+Even looking within jobs that shared the same title, the function was often wildly different. A "Solutions Architect" role could mean "sales presentations, slide decks, 30% travel," or it could mean "make the most important technical decisions at the company," or something in the middle.
+
+I wanted to screen out jobs that didn't match my career trajectory, and only keep jobs where my experience was relevant. 
 
 ---
 
-### Reason #2: Finding the right company, not just the right role
+### Reason #3: Culture fit affects role fit
 
 I also made this tool because I wanted to find companies that, like me, value iterative improvement and long-term thinking. Companies that want to scale without burnout, through a recursive dedication to quality at every level of the company, rather than simply "results now, strategy later." This means hiring people who are good at spotting problems in advance.
 
