@@ -17,6 +17,7 @@ ASHBY_BOARDS = {
     "Endex": "endex",
     "Endra": "endra",
     "Globo": "globo",
+    "Legora": "legora",
 }
 
 initialize_database()
